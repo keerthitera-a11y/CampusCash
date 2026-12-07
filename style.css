@@ -1,0 +1,226 @@
+
+/* General website styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F7F8F4;
+    color: #26382D;
+    margin: 0;
+}
+
+/* Website header */
+header {
+    background-color: #234D3C;
+    color: white;
+    padding: 25px 40px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header p {
+    margin: 8px 0 0;
+    color: #E8EFE6;
+}
+
+/* Main content */
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 25px;
+}
+
+h2 {
+    margin-top: 0;
+}
+
+/* Budget summary cards */
+.summary {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.summary-card {
+    background-color: #E8EFE6;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.summary-card p {
+    margin-top: 0;
+    font-size: 14px;
+}
+
+.summary-card h2 {
+    margin-bottom: 0;
+    color: #234D3C;
+    font-size: 26px;
+}
+
+/* Two-column dashboard layout */
+.dashboard {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+/* Individual dashboard sections */
+.panel {
+    background-color: white;
+    border: 1px solid #DCE5DC;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+.panel h2 {
+    font-size: 22px;
+    color: #234D3C;
+}
+
+/* Input labels */
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Input boxes and dropdown menus */
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #CDD8CE;
+    border-radius: 6px;
+    background-color: white;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    background-color: #234D3C;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 13px;
+    margin-top: 20px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #376B50;
+}
+
+/* Spending progress bars */
+.progress-bar {
+    width: 100%;
+    height: 12px;
+    background-color: #E8EFE6;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#budget-bar {
+    width: 0%;
+    height: 100%;
+    background-color: #234D3C;
+}
+
+.category-bar {
+    width: 0%;
+    height: 100%;
+    background-color: #83A88D;
+}
+
+/* Individual category colors */
+#housing-bar {
+    background-color: #234D3C;
+}
+
+#food-bar {
+    background-color: #83A88D;
+}
+
+#school-bar {
+    background-color: #D5B77A;
+}
+
+#entertainment-bar {
+    background-color: #9CAFC5;
+}
+
+#transportation-bar {
+    background-color: #C69B8A;
+}
+
+#other-bar {
+    background-color: #A8AAA5;
+}
+
+/* Budget status message */
+#budget-message {
+    font-size: 14px;
+    color: #647567;
+    margin-bottom: 0;
+}
+
+/* Expense history */
+#expense-list {
+    margin-top: 20px;
+}
+
+.expense-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #E8EFE6;
+}
+
+.expense-item p {
+    margin: 5px 0;
+}
+
+/* Delete expense button */
+.delete-button {
+    width: auto;
+    background-color: #F5E5E5;
+    color: #A34545;
+    padding: 8px 12px;
+    margin: 0;
+    font-size: 13px;
+}
+
+.delete-button:hover {
+    background-color: #EBCACA;
+}
+
+/* Website footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #647567;
+    font-size: 13px;
+}
+
+/* Adjust layout for smaller screens */
+@media (max-width: 750px) {
+    .summary {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+}

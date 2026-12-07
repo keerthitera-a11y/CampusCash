@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusCash</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>CampusCash</h1>
+    </header>
+
+    <main>
+
+        <h2>My Monthly Budget</h2>
+
+        <!-- Budget summary -->
+        <div class="summary">
+
+            <div class="summary-card">
+                <p>Monthly Income</p>
+                <h2 id="display-income">$0.00</h2>
+            </div>
+
+            <div class="summary-card">
+                <p>Total Expenses</p>
+                <h2 id="display-expenses">$0.00</h2>
+            </div>
+
+            <div class="summary-card">
+                <p>Remaining Balance</p>
+                <h2 id="display-balance">$0.00</h2>
+            </div>
+
+            <div class="summary-card">
+                <p>Savings Goal</p>
+                <h2 id="display-savings">$0.00</h2>
+            </div>
+
+        </div>
+
+        <!-- Monthly spending limit -->
+        <section class="panel">
+            <h2>Monthly Spending Limit</h2>
+
+            <div class="progress-bar">
+                <div id="budget-bar"></div>
+            </div>
+
+            <p id="budget-message">Set your monthly spending limit.</p>
+        </section>
+
+        <div class="dashboard">
+
+            <!-- Set budget section -->
+            <section class="panel">
+                <h2>Set Your Budget</h2>
+
+                <label for="income">Monthly Income</label>
+                <input type="number" id="income" placeholder="Enter amount" min="0">
+
+                <label for="limit">Spending Limit</label>
+                <input type="number" id="limit" placeholder="Enter amount" min="0">
+
+                <label for="savings">Savings Goal</label>
+                <input type="number" id="savings" placeholder="Enter amount" min="0">
+
+                <button id="update-budget">Update Budget</button>
+            </section>
+
+            <!-- Add expense section -->
+            <section class="panel">
+                <h2>Add an Expense</h2>
+
+                <label for="expense-name">Expense Name</label>
+                <input type="text" id="expense-name" placeholder="Enter name">
+
+                <label for="expense-amount">Expense Amount</label>
+                <input type="number" id="expense-amount" placeholder="Enter amount" min="0">
+
+                <label for="category">Category</label>
+                <select id="category">
+                    <option value="">Select Category</option>
+                    <option value="Housing">Housing</option>
+                    <option value="Food">Food</option>
+                    <option value="School">School</option>
+                    <option value="Entertainment">Entertainment</option>
+                    <option value="Transportation">Transportation</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <button id="add-expense">Add Expense</button>
+            </section>
+
+            <!-- Expense history section -->
+            <section class="panel">
+                <h2>Expense History</h2>
+
+                <label for="filter-category">Filter by Category</label>
+                <select id="filter-category">
+                    <option value="All">All Categories</option>
+                    <option value="Housing">Housing</option>
+                    <option value="Food">Food</option>
+                    <option value="School">School</option>
+                    <option value="Entertainment">Entertainment</option>
+                    <option value="Transportation">Transportation</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <div id="expense-list">
+                    <p>No expenses added yet.</p>
+                </div>
+            </section>
+
+            <!-- Spending breakdown section -->
+            <section class="panel">
+                <h2>Spending Breakdown</h2>
+
+                <p>Housing</p>
+                <div class="progress-bar">
+                    <div id="housing-bar" class="category-bar"></div>
+                </div>
+
+                <p>Food</p>
+                <div class="progress-bar">
+                    <div id="food-bar" class="category-bar"></div>
+                </div>
+
+                <p>School</p>
+                <div class="progress-bar">
+                    <div id="school-bar" class="category-bar"></div>
+                </div>
+
+                <p>Entertainment</p>
+                <div class="progress-bar">
+                    <div id="entertainment-bar" class="category-bar"></div>
+                </div>
+
+                <p>Transportation</p>
+                <div class="progress-bar">
+                    <div id="transportation-bar" class="category-bar"></div>
+                </div>
+
+                <p>Other</p>
+                <div class="progress-bar">
+                    <div id="other-bar" class="category-bar"></div>
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>CampusCash | College Student Budget Planner</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
